@@ -35,7 +35,7 @@ function checkLine(line: string): void {
     throw new Error('line must not contain a double space');
   }
   if (!line.endsWith('.')) {
-    throw new Error('line must end with a period (one complete sentence)');
+    throw new Error('line must end with a period so it reads as one complete sentence');
   }
 }
 
